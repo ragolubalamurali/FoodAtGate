@@ -38,4 +38,5 @@ A Full Stack Food Ordering System built using:
 - MongoDB Atlas
 
 ---
+Deployed/ Live URL: [https://footatgate.vercel.app](https://foodatgate.vercel.app/)
 
